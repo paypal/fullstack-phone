@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.217.0
+
+* Metadata:
+  * Updated to libphonenumber v9.0.45
+
 ## 1.216.0
 
 * Metadata:
